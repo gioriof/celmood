@@ -1,0 +1,669 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --negro:#000000;
+    --gris:#836a87;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: "Montserrat", sans-serif;
+} 
+
+
+body{
+    background-color: rgb(13, 13, 49);
+    
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+
+/*header*/
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1em;
+    height: 80px;
+}
+
+#logo {
+    width: 50px;
+}
+
+#hamburg{
+    width: 30px;
+}
+
+nav{
+    display: none;
+}
+
+#carrito{
+    display: none;
+}
+
+
+#cajafinal{
+    display: none;
+}
+/*header*/
+
+
+
+
+
+/*hero*/
+#hero{
+    background-image: url(img/smartphone-moderno.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 800px;
+    padding-top: 15em;
+    padding-left: 1.5em;
+}
+
+#textos{
+    padding: 15px;
+}
+
+
+#adelante{
+    color: rgb(210, 78, 162);
+    font-size: 1.4em;
+    font-weight: bold;
+    display: block;
+    
+}
+
+#lanzamientos{
+    color: white;
+    font-size: 0.8em;
+}
+
+#punto{
+    color:rgb(186, 51, 137) ;
+}
+
+h1{
+    margin-top: 0.2em;
+    margin-bottom: 0.3em;
+
+}
+
+#textos p{
+    color: white;
+    font-weight: bold;
+}
+
+#textos a{
+    background-color: rgb(100, 27, 69);
+    color: white;
+    font-weight: bold;
+    padding: 0.5em 1em;
+    font-size: 1.1em;
+    border-radius: 10px; 
+    display: inline-block; 
+    margin-top: 1em;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+#textos a:hover{
+    background-color: rgb(12, 26, 213);
+}
+/*hero*/
+
+
+
+
+/*section 1*/
+#sectionuno h2{
+    font-size: 1.8em;
+    color: rgb(210, 78, 162);
+    margin: 0.5em;
+    text-shadow: 3px 3px 6px rgba(95, 94, 94, 0.5);
+    text-align: start;
+}
+
+#contenedor h3{
+    font-size: 1em;
+    margin-bottom: 0.3em;
+    color: rgb(210, 78, 162);
+    margin-top: 0.5em;
+}
+
+#sectionuno{
+    background-color:  rgb(13, 13, 49);
+    margin: 0 auto;
+    width: 90%;
+}
+
+#contenedor article {
+    width: 45%;
+    margin-bottom: 0.6em;
+}
+
+#contenedor{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+#contenedor img{
+    width: 100%;
+    box-shadow: 0 0 8px rgba(255,255,255,0.8); 
+    border-radius: 10px;  
+}
+
+#articleultimo{
+    flex-grow: 1;
+}
+
+
+#contenedor p{
+    color: white;
+    font-size: 0.9em;
+}
+
+#contenedor  a{
+    background-color: rgb(143, 58, 107);
+    color: white;
+    font-weight: bold;
+    padding: 0.3em 0.5em;
+    font-size: 0.9em;
+    border-radius: 10px; 
+    display: inline-block; 
+    margin-top: 1em;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    margin-bottom: 0.6em;
+}
+
+#contenedor a:hover{
+    background-color:  rgb(12, 26, 213);
+}
+/*section 1*/
+
+
+
+/*section 2*/
+#sectiondos{
+    background-color: #69686b;
+    border-radius: 20px;
+}
+
+#contenedordos{
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    margin: 0 auto;
+}
+
+#contenedordos img{
+    margin-bottom: 0.7em;
+    border-radius: 15px;
+    box-shadow: 1px 4px 8px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease;
+}
+
+#contenedordos img:hover{
+    transform: translateY(-10px);
+}
+
+
+#sectiondos h2{
+    font-size: 1.8em;
+    color: rgb(210, 78, 162);
+    padding: 0.7em;
+    text-shadow: 3px 3px 6px rgba(56, 54, 54, 0.5);
+    text-align: start;
+}
+/*section 2*/
+
+/*solo en escritorio*/
+    #soloenescritorio-dos{
+        display: none;
+    }
+
+    #soloenescritorio{
+        display: none;
+    }
+/*solo en escrotorio*/
+
+/*section 3*/
+#sectiontres article{
+    background-color: aliceblue;
+    padding: 1em;
+    border-radius: 6px;
+    box-shadow: 0px 0px 10px 0px rgb(26, 25, 25) inset;
+    align-items: flex-start;
+    margin: 2em auto;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+#sectiontres{
+    margin: 0 auto;
+    width: 90%;
+}
+
+#sectiontres article:hover{
+    transform: translateY(-10px);
+}
+
+
+#sectiontres h2{
+    font-size: 1.8em;
+    color: rgb(210, 78, 162);
+    padding-top: 1em;
+    text-shadow: 3px 3px 6px rgba(148, 144, 144, 0.5);
+    text-align: start;
+}
+
+.oculto{
+    display: none;
+} 
+
+.fila-uno .fila-, h3{
+    font-size: 1em;
+    margin-bottom: 0.5em;
+    color: rgb(210, 78, 162);
+
+}
+/*section 3*/
+
+/*footer*/
+footer{
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5em;
+    height: 80px;
+    border-top-left-radius: 10px;   
+    border-top-right-radius: 5px;
+}
+
+hr{
+    border: 2px solid  rgb(143, 58, 107);
+    margin: 3em auto;
+    width: 90%;
+}
+
+footer p{
+    color: #4b4a4a;
+    font-size: 0.9em;
+    font-weight: bold;
+}
+
+#contenedorfooter img{ 
+    width: 30px;
+}
+
+#contenedorfooter{
+    display: flex;
+    justify-content: flex-end;
+}
+
+footer a{
+    color: rgb(143, 58, 107);
+    font-weight: bold;
+    font-size: 0.9em;
+}
+
+footer a:hover{
+    color: darkblue;
+}
+
+#creditos {
+    color: white;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#creditos h1{
+    color: rgb(143, 58, 107);
+}
+
+.articlecreditos h2{
+    color: rgb(143, 58, 107);
+}
+
+.articlecreditos{
+    margin-bottom: 30px;
+}
+
+.articlecreditos a{
+    background-color: rgb(143, 58, 107);
+    color: white;
+    font-weight: bold;
+    padding: 0.3em 0.5em;
+    font-size: 0.9em;
+    border-radius: 10px; 
+    display: inline-block; 
+    margin-top: 1em;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+ul li{
+    list-style: inside;
+}
+
+
+
+
+
+@media all and (min-width:768px) {
+    /*header de tablet*/
+    #hamburg{
+        display: none;
+    }
+
+    #carrito{
+        display: block;
+        margin-left: 0.8em;
+    }
+
+    #carrito img{
+        width: 3em;
+    }
+
+    #cajafinal{
+            display: flex;
+            justify-content: flex-end;
+    }
+
+    header nav{
+        margin: 0 auto;
+        gap: 1em;
+    }
+
+
+    nav{
+        display: flex;
+        align-items: center;
+    }
+
+    nav a{
+    background-color: rgb(143, 58, 107);
+    color: white;
+    font-size: 0.7em;
+    border-radius: 5px; 
+    transition: all 0.3s;
+    cursor: pointer;
+    }
+
+    #diferente{
+    background-color: rgb(129, 133, 195);
+    }
+
+    nav a:hover{
+    background-color: rgb(74, 118, 220);
+}
+
+    header nav a{
+        color: white;
+        padding: 0.5em;
+    }
+
+    #cajafinal{
+        display: flex;
+        justify-content: flex-start;
+        gap: 10px;
+    }
+
+
+    /*header*/
+
+    /*section 1*/
+    #contenedor .articlearriba{
+        flex-basis: 30%;
+    }
+
+
+        #articleultimo img{
+        object-fit: cover;
+        height: 188px;
+    }
+
+    #articleultimo{
+        flex-grow: 0;
+    }
+
+    #contenedor article{
+        width: 65%;
+    }
+
+
+    h2{
+        text-align: start;
+        font-size: 1.9em;
+    }
+    /*section 1 tablet*/
+
+    /*section 2*/
+    #contenedordos{
+    flex-direction: row;
+    justify-content: space-between;
+    width: 90%;
+    padding-bottom: 3em;
+    }
+
+    #contenedordos img{
+        width: 30%;
+    }
+
+
+    #sectiondos h2{
+    font-size: 1.8em;
+    color: rgb(210, 78, 162);
+    text-shadow: 3px 3px 6px rgba(10, 9, 9, 0.5);
+    text-align: start;
+    padding-left: 1.5em;
+    }
+        /*section 2*/
+
+        /*solo en escritorio*/
+        #soloenescritorio-dos{
+        display: none;
+    }
+        /*solo en escritorio*/
+
+
+        /*section 3*/
+        .oculto{
+            display: block;
+        }
+
+        #sectiontres{
+            width: 90%;
+            margin: 0 auto;
+        }
+
+        .fila-uno, .fila-dos{ 
+            display: flex;
+            gap: 1em;
+        }
+
+        .fila-uno article{
+            width: 32%;
+        }
+
+        .fila-dos article{
+        width: 49%;
+        }
+        
+        #sectiontres h2{
+            text-align: start;
+            padding-top: 2em;
+        }
+    }
+
+
+    @media all and (min-width:1200px) {
+
+        header a{
+            font-size: 1em;
+            text-align: center;
+        }
+
+            #carrito{
+            display: block;
+        }
+
+        
+    /*hero de escritorio*/
+    #textos{
+        width: 1200px;
+        margin: 0 auto;
+    }
+    #adelante{
+        font-size: 2em;
+    }
+
+    #lanzamientos{
+        font-size: 1em;
+    }
+    /*hero de escritorio*/
+
+        /*section 1 escritorio */
+        #sectionuno{
+            max-width: 1280px;
+            margin: 0 auto;
+            margin-bottom: 1.2em;
+        }
+        #sectionuno h2{
+            text-align: center;
+            font-size: 2.5em;
+            padding-bottom: 1em;
+            padding-top: 1em;
+        }
+
+        #contenedor .articlearriba{
+            flex-basis: 22%;
+        }
+
+        #contenedor article{
+            width: 47%;
+        }
+        /*section 1 escritorio */
+
+        /*section 2 escritorio */
+        #contenedordos{
+            width: 98%;
+            justify-content: center;
+            gap: 1%;
+        }
+
+        #contenedordos img{
+            width: 30%;
+            height: auto;
+        }
+
+
+        #sectiondos h2{
+            text-align: center;
+            font-size: 2.5em;
+            padding-bottom: 1em;
+            padding-top: 1em;
+        }
+        /*section 2 escritorio */
+
+        /*solo en escritorio*/
+        #soloenescritorio{
+            display: block;
+        }
+
+        #soloenescritorio-dos{
+            display: block;
+        }
+
+        #soloenescritorio-dos img{
+            width: 100%;
+            object-fit: cover;
+            height: 256px;
+            margin-top: 3em;
+        }
+
+        #articleultimo img{
+        height: 256px;
+    }
+        /*solo en escritorio*/
+
+        /*section 3 escritorio */
+        #sectiontres{
+            width: 100%;
+        }
+
+        #sectiontres h2{
+            margin-bottom: 0.5em;
+            text-align: center;
+            font-size: 2.5em;
+        }
+
+
+            .contenedorultimo{
+                max-width: 1200px;
+                margin: 0 auto;
+                width: 55%;
+            }
+
+
+
+
+
+        /*section 3 escritorio */
+
+        /*footer*/
+        hr{
+            width: 98%;
+        }
+
+        footer{
+            font-size: 1.3em;
+        }
+
+        #contenedorfooter img{
+            width: 40px;
+        }
+        /*footer*/
+
+
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
